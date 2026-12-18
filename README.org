@@ -4,7 +4,7 @@ Command line option interface for Deploy deployment system
 
 |---------+-----------------------------------------------------------|
 | source  | git:https://codeberg.org/shinmera/deploy-command-line.git |
-| commit  | 2c72a46                                                   |
+| commit  | a7aca2b                                                   |
 | systems | deploy-command-line                                       |
 |---------+-----------------------------------------------------------|
 ----------------------|
